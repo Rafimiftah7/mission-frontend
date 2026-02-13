@@ -1,0 +1,35 @@
+/* Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Tailwind */
+
+/* Images Start */
+.bg-1 {
+  background-image: url("https://res.cloudinary.com/dvym5vxsw/image/upload/v1766192005/bg-1_bxytm9.jpg");
+}
+.bg-register {
+  background-image: url("https://res.cloudinary.com/dvym5vxsw/image/upload/v1766191504/bg-2_ftfgvk.jpg");
+}
+.bg-login {
+  background-image: url("https://res.cloudinary.com/dvym5vxsw/image/upload/v1766191504/bg-3_cv3ttd.jpg");
+}
+.bg-header {
+  background-image: url("https://www.youtube.com/embed/R4wiXj9NmEE?si=cSRymUkWl9VQNp3_&amp;start=2");
+}
+/* Images End */
+
+/* Modal Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #0f1012;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #333;
+  border-radius: 20px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}
