@@ -18,13 +18,13 @@ const sendVerificationEmail = async (userEmail, token) => {
   const verificationLink = `${BASE_URL}/api/auth/verify?token=${token}`;
 
   const mailOptions = {
-    from: '"YudzFlix Admin (yvdzke)" <no-reply@yudzflix.com>',
+    from: '"Movie Chill Admin (isee)" <no-reply@MovieChill.com>',
     to: userEmail,
-    subject: "Verifikasi Akun YudzFlix Guysssssssssss 🎬",
+    subject: "Verifikasi Akun dlu yaa 🎬",
     html: `
       <h3>Halo! 👋</h3>
-      <p>Klik ae linglung dibawah yahhh huhuhuhu:</p>
-      <a href="${verificationLink}">Nihhhh Verif dulu kocak baru login kwkwkw pencet ae yah</a>
+      <p>Klik disini </p>
+      <a href="${verificationLink}">Verif gess</a>
     `,
   };
 

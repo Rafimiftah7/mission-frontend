@@ -4,7 +4,7 @@ import SplashCursor from "../components/ReactBit/CursorSplash";
 const Home = () => {
   return (
     <div className="w-full min-h-screen bg-1 bg-cover flex items-center relative overflow-hidden">
-      <SplashCursor />
+      
       <NavBar></NavBar>
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 px-10 py-20">
         {/* LEFT */}
@@ -13,18 +13,10 @@ const Home = () => {
             Movie Streaming Platform
           </p>
 
-          <h1 className="text-6xl font-bold text-white mt-3">YudzFlix</h1>
+          <h1 className="text-6xl font-bold text-white mt-3">Movie Chill</h1>
 
           <p className="text-gray-300 mt-6 leading-relaxed">
-            YudzFlix is a web-based application designed to give users access to
-            a wide library of movies and TV shows from their devices. YudzFlix
-            offers a user-friendly interface that allows users to search for
-            movies and TV shows and start watching instantly. It provides
-            personalized recommendations based on users’ viewing habits, helping
-            them discover new movies and shows they might not have found
-            otherwise. In addition, YudzFlix offers original content, including
-            exclusive movies and TV series that can only be found on the
-            YudzFlix platform.
+            Movie Chill is a web-based platform designed to provide seamless access to an extensive library of films and TV shows across various devices. Featuring an intuitive interface, Movie Chill allows users to effortlessly browse and stream their favorite content instantly. The platform delivers tailored suggestions based on individual viewing patterns, helping audiences discover hidden gems they might otherwise miss. Furthermore, Movie Chill boasts a selection of exclusive original movies and series available only on this platform.
           </p>
         </div>
 

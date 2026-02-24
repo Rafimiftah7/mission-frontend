@@ -137,7 +137,7 @@ const NavBar = () => {
             >
               <MdMovie className="text-3xl" />
               {/* Di Mobile, teks logo disembunyikan jika layar sangat kecil, opsional */}
-              <span className="inline">YudzFlix</span>
+              <span className="inline">Movie Chill</span>
             </Link>
 
             {!hideMiddleMenu && (

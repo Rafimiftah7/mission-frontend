@@ -4,9 +4,9 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
         <div>
           <h2 className="text-white text-2xl font-bold mb-3 flex items-center gap-2">
-            YudzFlix
+            Movie Chill
           </h2>
-          <p className="text-sm">@2025 YudzFlix All Rights Reserved.</p>
+          <p className="text-sm">@2025 Movie Chill Rights Reserved.</p>
         </div>
 
         {/* Genre Section */}

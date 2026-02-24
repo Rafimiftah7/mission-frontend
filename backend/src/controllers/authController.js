@@ -153,8 +153,8 @@ const verifyEmail = async (req, res) => {
       <div style="text-align: center; padding: 50px; font-family: Arial;">
         <h1 style="color: green;">Email Verified Successfully! ✅</h1>
         <p>Halo <b>${user.fullname}</b>, akun kamu sudah aktif.</p>
-        <p>Silakan kembali ke aplikasi YudzFlix untuk login.</p>
-        <a href="https://yudzflix.vercel.app/login" style="background: #333; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Login Sekarang</a>
+        <p>Silakan kembali ke aplikasi Movie Chill untuk login.</p>
+        <a href="https://moviechill.vercel.app/login" style="background: #333; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Login Sekarang</a>
       </div>
       </body>
     `);
